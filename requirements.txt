@@ -1,0 +1,12 @@
+numpy
+pandas
+scipy
+scikit-learn
+statsmodels
+xgboost
+pygam==0.12.0
+pyarrow
+matplotlib
+geopandas
+joblib
+earthengine-api  # Module00 only

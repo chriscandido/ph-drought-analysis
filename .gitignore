@@ -1,0 +1,12 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# confidential Department of Agriculture damage report: stays on Drive, never in the repository
+*.xlsx
+*confidential*
+*.parquet
+*.csv
+*.joblib
+report/
+*.xls
