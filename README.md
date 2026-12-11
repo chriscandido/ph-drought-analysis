@@ -1,5 +1,7 @@
 # CADI: Combined Agricultural Drought Indicator (analysis code)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25086854.svg)](https://doi.org/10.5281/zenodo.25086854)
+
 Code for the paper *A Combined Agricultural Drought Indicator (CADI) for Screening Reported El Niño Impacts in the Philippines* (Remote Sensing Applications: Society and Environment, manuscript RSASE-D-26-02845).
 
 CADI is a report-aligned screening indicator. It ranks Philippine provinces by how likely they are to have recorded El Niño crop damage, using monthly Earth-observation and reanalysis indicators. It is not a forecast and not a measure of drought severity or loss.
@@ -26,7 +28,7 @@ CADI is a report-aligned screening indicator. It ranks Philippine provinces by h
 
 ## Citation
 
-If you use this code, please cite the paper and the archived release: [DOI to be added].
+If you use this code, please cite the paper and the archived release: https://doi.org/10.5281/zenodo.25086854
 
 ## License
 
